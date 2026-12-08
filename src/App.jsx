@@ -6,6 +6,7 @@ import { Footer } from './components/Footer.jsx';
 import { Hero } from './components/Hero.jsx';
 import { Nav } from './components/Nav.jsx';
 import { ProjectDialog } from './components/ProjectDialog.jsx';
+import { ScrollStory } from './components/ScrollStory.jsx';
 import { Skills } from './components/Skills.jsx';
 import { Work } from './components/Work.jsx';
 import { useMagnetic } from './hooks/useMagnetic.js';
@@ -25,6 +26,7 @@ export default function App() {
       <Nav theme={theme} onToggleTheme={toggleTheme} />
       <main id="main">
         <Hero />
+        <ScrollStory />
         <Work onOpen={setOpenProject} />
         <About />
         <Skills onOpen={setOpenProject} />
